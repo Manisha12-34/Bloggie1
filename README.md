@@ -1,2 +1,2 @@
-# Bloggie1
+# Bloggie.API
 Project
